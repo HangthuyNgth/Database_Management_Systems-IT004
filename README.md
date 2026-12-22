@@ -1,4 +1,4 @@
-# 📊 Relational Database Systems & SQL Analytics (Sales & Academic Management)
+#  Relational Database Systems & SQL Analytics (Sales & Academic Management)
 
 This repository contains the complete SQL scripts for designing, implementing, and querying two comprehensive relational database systems developed as part of a Database Systems course:
 1. **Sales Management System** (Retail & Customer Analytics)[cite: 1]
@@ -6,7 +6,7 @@ This repository contains the complete SQL scripts for designing, implementing, a
 
 ---
 
-## 📌 Project Architecture & ERD Diagrams
+##  Project Architecture & ERD Diagrams
 
 Both databases follow a fully normalized relational structure (3NF) to enforce referential integrity and optimize query performance:
 
@@ -31,14 +31,14 @@ Both databases follow a fully normalized relational structure (3NF) to enforce r
 
 ---
 
-## 🛠 Tech Stack & Core Concepts
+##  Tech Stack & Core Concepts
 * **Language:** SQL (Data Definition Language & Data Manipulation Language)[cite: 4, 5, 11, 12]
 * **Database Engine:** MS SQL Server / MySQL
 * **Core Concepts:** 3NF Normalization, Complex Constraints & Triggers, Multi-table `JOIN`s, Correlated Subqueries, Aggregations (`GROUP BY`, `HAVING`), Window Functions (`RANK`, `DENSE_RANK`), Set Operations.
 
 ---
 
-## 💡 Key Business & Academic Analytics Solved
+##  Key Business & Academic Analytics Solved
 
 ### 🛒 Sales Domain:
 1. **Revenue Analytics:** Calculating daily/monthly revenue trends and average order values[cite: 6].
@@ -51,22 +51,3 @@ Both databases follow a fully normalized relational structure (3NF) to enforce r
 2. **Course & Prerequisite Tracking:** Verifying student eligibility based on course prerequisites[cite: 12].
 3. **Faculty Workload Analysis:** Tracking teaching load per instructor across semesters and academic years[cite: 14].
 4. **Failure Rate Analytics:** Identifying high-difficulty courses based on first-attempt failure rates[cite: 14].
-
----
-
-## 📁 Repository Structure
-
-```text
-.
-├── assets/
-│   └── 01_database_erd_diagram.png
-├── scripts/
-│   ├── sales_db/
-│   │   ├── 01_sales_schema.sql
-│   │   ├── 02_sales_data.sql
-│   │   └── 03_sales_queries.sql
-│   └── academic_db/
-│       ├── 01_academic_schema.sql
-│       ├── 02_academic_data.sql
-│       └── 03_academic_queries.sql
-└── README.md
